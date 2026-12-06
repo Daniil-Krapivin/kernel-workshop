@@ -1,0 +1,22 @@
+[
+  "100-days-of-cuda-daily/day 01/vectAdd.cu",
+  "100-days-of-cuda-daily/day 02/MatrixAdd.cu",
+  "100-days-of-cuda-daily/day 03/matrix_vec_mult.cu",
+  "100-days-of-cuda-daily/day 04/partialSum.cu",
+  "100-days-of-cuda-daily/day 05/LayerNorm.cu",
+  "100-days-of-cuda-daily/day 06/MatrixTranspose.cu",
+  "100-days-of-cuda-daily/day 07/one_d_convolution_with_tiling.cu",
+  "100-days-of-cuda-daily/day 08/prefixsum_brent_kung_algorithm.cu",
+  "100-days-of-cuda-daily/day 09/flash_attention_forward.cu",
+  "100-days-of-cuda-daily/day 10/flash_attention_forward.cu",
+  "100-days-of-cuda-daily/day 11/sparse_MatrixVecMult_Hybrid_ELL_COO.cu",
+  "100-days-of-cuda-daily/day 12/merge_sort.cu",
+  "100-days-of-cuda-daily/day 13/Bfs/bfs_kernel.cu",
+  "100-days-of-cuda-daily/day 14/cmpFHD.cu",
+  "100-days-of-cuda-daily/day 15/flash_attention_backprop/kernels.cu",
+  "100-days-of-cuda-daily/day 16/NaiveBayes.cu",
+  "100-days-of-cuda-daily/day 17/vectorAdditionCublas.cu",
+  "100-days-of-cuda-daily/day 18/MutMul_cublas.cu",
+  "100-days-of-cuda-daily/day 19/fcnet.cu",
+  "100-days-of-cuda-daily/day 20/RoPE.cu"
+]

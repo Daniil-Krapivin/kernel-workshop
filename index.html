@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-pack="neon-instrument">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a161a">
+  <title>Kernel Workshop · CUDA</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style-pack/tokens.css" data-ga-style>
+  <link rel="stylesheet" href="scene.css">
+  <script defer src="ga-kernel.js"></script>
+  <script defer src="rules.js"></script>
+  <script defer src="scene.js"></script>
+</head>
+<body>
+  <header class="mast"><div class="wrap mast-inner">
+    <b class="brand"><span class="mark" aria-hidden="true">///</span><span data-msg="brand">Kernel Workshop</span></b>
+    <nav><button id="missions" aria-haspopup="dialog"></button><button id="language" data-ga-locale-switch></button></nav>
+  </div></header>
+  <main class="wrap" data-ga-world>
+    <div class="pagehead"><div class="eyebrow" id="day"></div><h1 id="title"></h1><p id="goal"></p></div>
+    <section class="board" data-ga-art-stage aria-labelledby="trace-label">
+      <div class="board-head"><b id="trace-label" class="eyebrow" data-msg="trace"></b><span id="meter" class="mono"></span></div>
+      <div id="lanes"></div>
+      <div class="probe"><div><b class="eyebrow" data-msg="probe"></b><span id="probe-name" class="mono"></span></div><p id="probe-result" aria-live="polite"></p></div>
+    </section>
+    <section id="floor"><h2 data-msg="config"></h2><div class="controls"><div id="knobs"></div><button class="primary" id="launch" data-msg="launch"></button></div></section>
+    <p id="signal" role="status"></p>
+    <section id="editor" hidden><div class="eyebrow" data-msg="edit"></div><h2 data-msg="repair"></h2>
+      <p id="lesson"></p><div class="codebox"><label id="assignment" for="expression"></label>
+      <input id="expression" maxlength="200" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" dir="ltr"><span>;</span></div>
+      <div class="edit-actions"><button id="test" class="primary" data-msg="test"></button><button id="hint" data-msg="hint"></button></div>
+      <output id="feedback" aria-live="polite"></output><pre id="code-hint" hidden></pre>
+    </section>
+    <section id="result" hidden><div class="eyebrow" data-msg="passed"></div><h2 id="result-title"></h2><p id="receipt"></p>
+      <code id="solved"></code><div class="edit-actions"><button id="next" class="primary"></button><button id="retry" data-msg="replay"></button></div></section>
+    <details id="notes"><summary data-msg="bench"></summary><p id="explain"></p><div id="inputs"></div><p class="source"><span data-msg="source"></span> <code id="file"></code></p></details>
+  </main>
+  <dialog id="library"><div class="dialog-head"><div><div class="eyebrow" data-msg="campaign"></div><h2 data-msg="select"></h2></div><button id="close" data-msg="close"></button></div>
+    <p id="progress"></p><div id="day-list"></div></dialog>
+  <noscript>Enable JavaScript to play Kernel Workshop.</noscript>
+</body></html>
