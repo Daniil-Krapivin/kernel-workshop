@@ -3,7 +3,7 @@
   const el=id=>document.getElementById(id), query=new URLSearchParams(location.search);
   const zh=query.get('lang')==='zh-CN',lang=zh?'zh-CN':'en';
   const get=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return r.json();};
-  const [copy,files]=await Promise.all([get('i18n/'+lang+'.json'),get('data/rules.json')]);
+  const [copy,files]=await Promise.all([get('i18n/'+lang+'.json?v=2'),get('data/rules.json')]);
   const t=(k,vars={})=>(copy[k]??k).replace(/\{(\w+)\}/g,(_,key)=>String(vars[key]));
   const text=(id,s)=>el(id).textContent=s;
   const node=(tag,content='',cls='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=content;return n;};
